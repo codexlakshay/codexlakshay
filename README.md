@@ -1,4 +1,4 @@
-Hi there, I'm [LAKSHAY AGARWAL] 👋
+# Hi there, I'm [LAKSHAY AGARWAL] 👋
 
 🎓 **Engineering Student ** focused on C++ Development, Smart Systems.
 
