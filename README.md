@@ -10,7 +10,9 @@
 
 * ⚙️ Engineering Focus: Embedded Systems, Control Systems, Microcontrollers, and Industrial Automation.
 
-* 💼 Looking fOR: Looking to connect with fellow developers for C++ projects,peer learning,and open-source contributions as I strengthen my programming foundation. 
+* 💼 Looking fOR: Looking to connect with fellow developers for C++ projects,peer learning,and open-source contributions as I strengthen my programming foundation.
+ <HR>
+
 
   🛠 Tech Stack & Tools
 
@@ -20,10 +22,13 @@
 Tools & Platforms: Git, GitHub, VS Code
 
 * Platforms: LeetCode, HackerRank
+  <HR>
 
   📂 Featured Focus Areas
 
 * 🧮 Algorithmic Solvers: Clean, optimized C++ implementations of complex algorithms.
+  
+  <HR>
 
   📫 Connect With Me
 
