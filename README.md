@@ -1,10 +1,10 @@
 # Hi there, I'm [LAKSHAY AGARWAL] 👋
 
 
-* 🎓 **Engineering Student** focused on C++ Development, Smart Systems.
+🎓 **Engineering Student** focused on C++ Development, Smart Systems.
 <HR>
 
-* 🎯 About Me
+🎯 About Me
 
 * 💻 Core Expertise: C++, Object-Oriented Programming, Data Structures & Algorithms.
 
@@ -12,7 +12,7 @@
 
 * 💼 Looking fOR: Looking to connect with fellow developers for C++ projects,peer learning,and open-source contributions as I strengthen my programming foundation. 
 
-* 🛠 Tech Stack & Tools
+  🛠 Tech Stack & Tools
 
 * Programming Languages: C++, C, HTML5, CSS
 
@@ -21,11 +21,11 @@ Tools & Platforms: Git, GitHub, VS Code
 
 * Platforms: LeetCode, HackerRank
 
-* 📂 Featured Focus Areas
+  📂 Featured Focus Areas
 
 * 🧮 Algorithmic Solvers: Clean, optimized C++ implementations of complex algorithms.
 
-* 📫 Connect With Me
+  📫 Connect With Me
 
 * 💼 [LinkedIn](www.linkedin.com/in/lakshay-agarwal-816aa8450)
 
