@@ -25,12 +25,9 @@ Platforms: LeetCode, HackerRank
 
 📫 Connect With Me
 
-💼 LinkedIn Profile
+💼 [LinkedIn Profile]"www.linkedin.com/in/lakshay-agarwal-816aa8450"
 
-🤝 Xing Profile
 
-🧩 LeetCode Profile
 
-🌐 Personal Portfolio Website
 
 📧 Email: lakshayagarwal0704@gmail.com
