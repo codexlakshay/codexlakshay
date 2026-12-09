@@ -1,20 +1,36 @@
 Hi there, I'm [LAKSHAY AGARWAL] 👋
+
 🎓 **Engineering Student ** focused on C++ Development, Smart Systems.
 
 🎯 About Me
+
 💻 Core Expertise: C++, Object-Oriented Programming, Data Structures & Algorithms.
+
 ⚙️ Engineering Focus: Embedded Systems, Control Systems, Microcontrollers, and Industrial Automation.
+
 💼 Looking fOR: Looking to connect with fellow developers for C++ projects,peer learning,and open-source contributions as I strengthen my programming foundation. 
+
 🛠 Tech Stack & Tools
+
 Programming Languages: C++, C, HTML5, CSS
+
 Concepts: Data Structures & Algorithms, OOP, Memory Management, Embedded Logic
 Tools & Platforms: Git, GitHub, VS Code
+
 Platforms: LeetCode, HackerRank
+
 📂 Featured Focus Areas
+
 🧮 Algorithmic Solvers: Clean, optimized C++ implementations of complex algorithms.
+
 📫 Connect With Me
+
 💼 LinkedIn Profile
+
 🤝 Xing Profile
+
 🧩 LeetCode Profile
+
 🌐 Personal Portfolio Website
+
 📧 Email: lakshayagarwal0704@gmail.com
