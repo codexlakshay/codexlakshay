@@ -16,7 +16,7 @@
 
   🛠 Tech Stack & Tools
 
-* Programming Languages: C++, C, HTML5, CSS
+* Programming Languages: C++, HTML5, CSS
 
 * Concepts: Data Structures & Algorithms, OOP, Memory Management, Embedded Logic
 Tools & Platforms: Git, GitHub, VS Code
