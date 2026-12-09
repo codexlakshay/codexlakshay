@@ -1,38 +1,38 @@
 # Hi there, I'm [LAKSHAY AGARWAL] 👋
 
 
-🎓 **Engineering Student** focused on C++ Development, Smart Systems.
+* 🎓 **Engineering Student** focused on C++ Development, Smart Systems.
 <HR>
 
-🎯 About Me
+* 🎯 About Me
 
-💻 Core Expertise: C++, Object-Oriented Programming, Data Structures & Algorithms.
+* 💻 Core Expertise: C++, Object-Oriented Programming, Data Structures & Algorithms.
 
-⚙️ Engineering Focus: Embedded Systems, Control Systems, Microcontrollers, and Industrial Automation.
+* ⚙️ Engineering Focus: Embedded Systems, Control Systems, Microcontrollers, and Industrial Automation.
 
-💼 Looking fOR: Looking to connect with fellow developers for C++ projects,peer learning,and open-source contributions as I strengthen my programming foundation. 
+* 💼 Looking fOR: Looking to connect with fellow developers for C++ projects,peer learning,and open-source contributions as I strengthen my programming foundation. 
 
-🛠 Tech Stack & Tools
+* 🛠 Tech Stack & Tools
 
-Programming Languages: C++, C, HTML5, CSS
+* Programming Languages: C++, C, HTML5, CSS
 
-Concepts: Data Structures & Algorithms, OOP, Memory Management, Embedded Logic
+* Concepts: Data Structures & Algorithms, OOP, Memory Management, Embedded Logic
 Tools & Platforms: Git, GitHub, VS Code
 
-Platforms: LeetCode, HackerRank
+* Platforms: LeetCode, HackerRank
 
-📂 Featured Focus Areas
+* 📂 Featured Focus Areas
 
-🧮 Algorithmic Solvers: Clean, optimized C++ implementations of complex algorithms.
+* 🧮 Algorithmic Solvers: Clean, optimized C++ implementations of complex algorithms.
 
-📫 Connect With Me
+* 📫 Connect With Me
 
-💼 [LinkedIn](www.linkedin.com/in/lakshay-agarwal-816aa8450)
+* 💼 [LinkedIn](www.linkedin.com/in/lakshay-agarwal-816aa8450)
 
-♂️ [Leetcode ](https://leetcode.com/u/lakshay_abesian)
-
-
+* ♂️ [Leetcode ](https://leetcode.com/u/lakshay_abesian)
 
 
 
-📧 Email: lakshayagarwal0704@gmail.com
+
+
+* 📧 Email: lakshayagarwal0704@gmail.com
