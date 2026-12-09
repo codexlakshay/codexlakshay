@@ -1,7 +1,8 @@
 # Hi there, I'm [LAKSHAY AGARWAL] 👋
-<HR>
+
 
 🎓 **Engineering Student** focused on C++ Development, Smart Systems.
+<HR>
 
 🎯 About Me
 
