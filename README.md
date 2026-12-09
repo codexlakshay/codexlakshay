@@ -32,7 +32,7 @@ Tools & Platforms: Git, GitHub, VS Code
 
   📫 Connect With Me
 
-* 💼 [LinkedIn](www.linkedin.com/in/lakshay-agarwal-816aa8450)
+* 💼 [LinkedIn](https//www.linkedin.com/in/lakshay-agarwal-816aa8450)
 
 * ♂️ [Leetcode ](https://leetcode.com/u/lakshay_abesian)
 
